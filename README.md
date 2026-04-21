@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there, I'm Siobhan 👋🌱
+
+I'm a PhD student at the University of Wollongong (UOW) in the field of cell and molecular biology with a research focus on axonal dysregulation in motor neuron disease.
+
+<a href="https://www.linkedin.com/in/siobhansuters/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="30"/>
+</a>
+
 
 <!--
 **siobhansuters/siobhansuters** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
